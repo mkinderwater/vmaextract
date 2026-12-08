@@ -23,6 +23,8 @@ Both are statically linked, zstd and zlib included, so no DLLs need to ship with
 - Backup contents lists the disks and config files. Double-click a config file to view it.
 - Extract runs on a background thread and shows progress, speed and time left. You can cancel at any time.
 
+2026-12-08_125511.png
+
 ## Command line
 
     vmaextract [-v] [-f] [--skip-hash] backup.vma.zst outdir
