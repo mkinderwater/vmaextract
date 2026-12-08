@@ -16,15 +16,10 @@ Both are statically linked, zstd and zlib included, so no DLLs need to ship with
 
 ## GUI
 
-- The look follows LeanMD: the same light and dark palettes (following the Windows app theme and high contrast), the system UI font, panel header strips and a bottom status strip with progress. Corners are square.
 - Pick the `.vma` file and the destination folder with the Browse buttons, or drop a file or folder on the window.
 - Picking a backup fills in the destination and reads the backup straight away. A typed or pasted path is read when you press Enter or leave the field.
 - Backup contents lists the disks and config files. Double-click a config file to view it.
 - Extract runs on a background thread and shows progress, speed and time left. You can cancel at any time.
-
-## Icon and resources
-
-`res/vmaextract-logo.svg` is the 64 unit master mark (LeanMD blue, square cut). `tools/make_icon.py` rebuilds `res/vmaextract-app.ico` from it at the same ten sizes LeanMD uses; it needs Pillow and is not part of the build. `res/vmaextract.rc` holds the icon, manifest and version info for both executables.
 
 ## Command line
 
