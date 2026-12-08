@@ -2,6 +2,8 @@
 
 Extracts disk images and config files from Proxmox VMA backups: plain `.vma`, `.vma.zst` and `.vma.gz`. Compressed backups are decompressed as they are read, so no temporary `.vma` is needed. This is a C++17 port of `vma.py`, with a native Win32 GUI and a command line version.
 
+Original credit to: https://github.com/jancc/vma-extractor/blob/master/vma.py
+
 ## Build (MSYS2 UCRT64)
 
     pacman -S --needed mingw-w64-ucrt-x86_64-gcc make mingw-w64-ucrt-x86_64-zstd mingw-w64-ucrt-x86_64-zlib
