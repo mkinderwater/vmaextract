@@ -1,0 +1,43 @@
+#include <windows.h>
+
+#define VMAX_VERSION_MAJOR 1
+#define VMAX_VERSION_MINOR 0
+#define VMAX_VERSION_PATCH 0
+#define VMAX_VERSION "1.0.0\0"
+
+#ifdef VMAX_CLI
+#define VMAX_DESCRIPTION "Proxmox VMA backup extractor (command line)\0"
+#define VMAX_FILENAME "vmaextract.exe\0"
+#else
+#define VMAX_DESCRIPTION "Proxmox VMA backup extractor\0"
+#define VMAX_FILENAME "vmaextract-gui.exe\0"
+#endif
+
+101 ICON "vmaextract-app.ico"
+1 RT_MANIFEST "vmaextract.manifest"
+
+VS_VERSION_INFO VERSIONINFO
+ FILEVERSION VMAX_VERSION_MAJOR,VMAX_VERSION_MINOR,VMAX_VERSION_PATCH,0
+ PRODUCTVERSION VMAX_VERSION_MAJOR,VMAX_VERSION_MINOR,VMAX_VERSION_PATCH,0
+ FILEOS VOS_NT_WINDOWS32
+ FILETYPE VFT_APP
+BEGIN
+ BLOCK "StringFileInfo"
+ BEGIN
+  BLOCK "040904B0"
+  BEGIN
+   VALUE "ProductName", "VMA Extract\0"
+   VALUE "FileDescription", VMAX_DESCRIPTION
+   VALUE "FileVersion", VMAX_VERSION
+   VALUE "ProductVersion", VMAX_VERSION
+   VALUE "CompanyName", "iCube Development (Calgary) Ltd.\0"
+   VALUE "LegalCopyright", "Copyright (c) 2026 iCube Development (Calgary) Ltd.\0"
+   VALUE "InternalName", "VMA Extract\0"
+   VALUE "OriginalFilename", VMAX_FILENAME
+  END
+ END
+ BLOCK "VarFileInfo"
+ BEGIN
+  VALUE "Translation", 0x0409, 1200
+ END
+END
